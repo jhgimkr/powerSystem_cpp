@@ -1,0 +1,18 @@
+ # Build directories
+build/
+bin/
+lib/
+
+# IDE files
+.vscode/
+*.user
+
+# Compiled files
+*.obj
+*.pdb
+*.exe
+*.dll
+*.ilk
+
+# Qt generated files
+*_autogen/

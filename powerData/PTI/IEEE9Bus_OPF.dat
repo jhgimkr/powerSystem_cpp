@@ -1,0 +1,13 @@
+3    0                        // 1. ISWH, KDAT
+0.001 100.0 0.001 100.0 0.001 // 2. EPSP, EPNTYP, EPSQ, EPNTYQ, EPSTOT
+10   10   50                  // 3. MPSTEP, MQSTEP, MITER
+1.0  2.0                      // 4. SIGINA, SIGMTR
+0.8  0.8  1.0                 // 5. OSCP, OSCQ, FUELSC
+1.0  1.0                      // 6. WHTPHS, WHTGV
+0.0001  0.0001                // 7. AEPS, VEPS
+0.95  1.05  0.90  1.10        // 8. BLOGV, BHIGV, BLOBV, BHIBV
+// --- 이 아래부터 비용 데이터 ---
+// BusID   pmax       pmin         a           b           c
+   1       100.       30.    0.009291    3.500000   10.000000
+   2       200.       30.    0.001685    2.750000    1.000000
+   3       100.       10.    0.001685    9.750000    1.000000
